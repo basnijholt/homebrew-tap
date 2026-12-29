@@ -1,6 +1,6 @@
 cask "agent-cli" do
-  version "0.113.0"
-  sha256 "3e760b83254ca1ea72760a6320ab6c4c5cdd586d7e71ac6a3c35d75d47e31bf6"
+  version "0.113.1"
+  sha256 "4bb8e93224fbd3aa3c7d91eb0dcc065fbe4d973034b14937582964a58b1ef2eb"
 
   url "https://github.com/basnijholt/agent-cli/releases/download/v#{version}/AgentCLI.dmg"
   name "Agent CLI"
